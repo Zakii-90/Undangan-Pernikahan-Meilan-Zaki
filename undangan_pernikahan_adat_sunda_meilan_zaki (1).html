@@ -1,0 +1,1049 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Undangan Pernikahan Adat Sunda — Meilan &amp; Zaki</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cormorant Garamond, Plus Jakarta Sans & Amiri -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        // Handler fallback gambar lokal agar langsung tersedia saat DOM dimuat
+        window.handleLocalPortraitLoaded = function (imgEl, fallbackId) {
+            if (imgEl) imgEl.classList.remove('hidden');
+            const fallbackEl = document.getElementById(fallbackId);
+            if (fallbackEl) fallbackEl.classList.add('hidden');
+        };
+
+        window.handleLocalPortraitError = function (imgEl, fallbackId) {
+            if (imgEl) imgEl.classList.add('hidden');
+            const fallbackEl = document.getElementById(fallbackId);
+            if (fallbackEl) fallbackEl.classList.remove('hidden');
+        };
+    </script>
+
+    <style>
+        :root {
+            --maroon-deep: #3D281D;
+            --maroon-primary: #634433;
+            --maroon-rich: #8C634C;
+            --gold-bright: #E6C79C;
+            --gold-classic: #D4AE7A;
+            --ivory-cream: #FDF9F3;
+            --glass-maroon: rgba(58, 38, 27, 0.80);
+        }
+
+        * {
+            box-sizing: border-box;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            background-color: var(--maroon-deep);
+            color: var(--ivory-cream);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .font-serif-sunda {
+            font-family: 'Cormorant Garamond', Georgia, serif;
+        }
+
+        .font-arabic {
+            font-family: 'Amiri', serif;
+        }
+
+        /* Pola Batik Kawung & Mega Mendung halus */
+        .sunda-pattern-overlay {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 2;
+            opacity: 0.14;
+            background-image:
+                radial-gradient(circle at 25px 25px, rgba(230, 199, 156, 0.45) 2px, transparent 2.5px),
+                radial-gradient(circle at 75px 75px, rgba(230, 199, 156, 0.45) 2px, transparent 2.5px),
+                radial-gradient(circle at 50px 50px, rgba(230, 199, 156, 0.25) 14px, transparent 15px);
+            background-size: 100px 100px;
+        }
+
+        /* Latar belakang slide berganti suasana Parahyangan bernuansa Coklat Susu */
+        .slide-bg-0 { background: radial-gradient(circle at 50% 18%, #A67B60 0%, #6B4B38 58%, #3B261B 100%); }
+        .slide-bg-1 { background: linear-gradient(160deg, #54392A 0%, #966D54 50%, #3E281C 100%); }
+        .slide-bg-2 { background: radial-gradient(circle at 30% 25%, #9E745B 0%, #634534 62%, #382419 100%); }
+        .slide-bg-3 { background: radial-gradient(circle at 70% 25%, #997057 0%, #5E4130 62%, #362218 100%); }
+        .slide-bg-4 { background: linear-gradient(145deg, #694937 0%, #A87E63 52%, #402A1E 100%); }
+        .slide-bg-5 { background: linear-gradient(170deg, #4F3527 0%, #8F674F 55%, #382419 100%); }
+        .slide-bg-6 { background: radial-gradient(circle at 50% 80%, #9E755B 0%, #634534 60%, #382419 100%); }
+        .slide-bg-7 { background: radial-gradient(circle at 50% 20%, #A3785E 0%, #664736 62%, #382419 100%); }
+
+        .slide-panel {
+            position: absolute;
+            inset: 0;
+            display: none;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 66px 16px 84px;
+            overflow-y: auto;
+            z-index: 5;
+            animation: slideReveal 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .slide-panel.active {
+            display: flex;
+        }
+
+        @keyframes slideReveal {
+            from {
+                opacity: 0;
+                transform: translateY(14px) scale(0.985);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        /* Kartu kaca coklat susu berbingkai karamel keemasan */
+        .maroon-glass {
+            background: var(--glass-maroon);
+            border: 1.5px solid rgba(230, 199, 156, 0.52);
+            box-shadow:
+                0 22px 55px rgba(28, 17, 11, 0.48),
+                inset 0 0 0 1px rgba(253, 249, 243, 0.10);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        /* Bingkai lengkung ganda emas khas pendopo Sunda */
+        .arch-frame {
+            border-radius: 999px 999px 24px 24px;
+            border: 2px solid var(--gold-bright);
+            box-shadow:
+                0 0 0 5px rgba(230, 199, 156, 0.18),
+                0 16px 34px rgba(28, 17, 11, 0.42);
+            overflow: hidden;
+            background: linear-gradient(180deg, rgba(140, 99, 76, 0.85), rgba(56, 36, 25, 0.95));
+        }
+
+        /* Animasi lembut karakter pengantin bergandengan */
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-4px); }
+        }
+
+        .couple-anim {
+            animation: gentleFloat 3.6s ease-in-out infinite;
+        }
+
+        /* Equalizer animasi musik */
+        .eq-bar {
+            width: 3px;
+            height: 10px;
+            background-color: var(--gold-bright);
+            border-radius: 999px;
+            transition: height 0.2s ease;
+        }
+        .eq-playing .eq-bar:nth-child(1) { animation: eqBounce 0.65s infinite alternate; }
+        .eq-playing .eq-bar:nth-child(2) { animation: eqBounce 0.45s infinite alternate 0.15s; }
+        .eq-playing .eq-bar:nth-child(3) { animation: eqBounce 0.75s infinite alternate 0.25s; }
+
+        @keyframes eqBounce {
+            0% { height: 4px; }
+            100% { height: 14px; }
+        }
+
+        /* Scrollbar halus di dalam slide */
+        .slide-panel::-webkit-scrollbar {
+            width: 4px;
+        }
+        .slide-panel::-webkit-scrollbar-thumb {
+            background: rgba(230, 195, 106, 0.35);
+            border-radius: 999px;
+        }
+    </style>
+</head>
+<body class="select-none">
+
+    <!-- Lapisan motif batik Parahyangan -->
+    <div class="sunda-pattern-overlay"></div>
+
+    <!-- Hiasan Bunga Melati Putih & Mawar Putih di Keempat Pojok Layar -->
+    <div class="fixed inset-0 pointer-events-none z-10 overflow-hidden" aria-hidden="true">
+        <!-- Pojok Kiri Atas -->
+        <svg class="w-32 h-32 sm:w-44 sm:h-44 fixed -top-2 -left-2 opacity-90 drop-shadow-lg" viewBox="0 0 200 200">
+            <!-- Sulur emas & dedaunan zaitun -->
+            <path d="M10,160 Q45,95 155,15" fill="none" stroke="#E6C36A" stroke-width="2" opacity="0.75"/>
+            <ellipse cx="48" cy="118" rx="18" ry="8" transform="rotate(-38 48 118)" fill="#5D7349"/>
+            <ellipse cx="105" cy="54" rx="19" ry="8" transform="rotate(-24 105 54)" fill="#6C8456"/>
+            <ellipse cx="78" cy="88" rx="15" ry="7" transform="rotate(28 78 88)" fill="#4D613C"/>
+            <!-- Untaian ronce melati putih -->
+            <circle cx="24" cy="145" r="4.5" fill="#FFFFFF"/>
+            <circle cx="24" cy="158" r="4" fill="#FBF6EE"/>
+            <circle cx="24" cy="170" r="3.5" fill="#FFFFFF"/>
+            <circle cx="142" cy="24" r="4.5" fill="#FFFFFF"/>
+            <circle cx="156" cy="24" r="4" fill="#FBF6EE"/>
+            <circle cx="169" cy="24" r="3.5" fill="#FFFFFF"/>
+            <!-- Mawar Putih Berlapis -->
+            <g transform="translate(52,52)">
+                <circle r="26" fill="#F5EFE6"/>
+                <circle r="20" fill="#FFFFFF"/>
+                <path d="M-14,-4 C-10,-16 10,-16 14,-4 C16,8 4,16 -6,12 C-14,9 -16,0 -14,-4 Z" fill="#F8F3EA" stroke="#E6C36A" stroke-width="0.8"/>
+                <path d="M-8,-2 C-5,-9 6,-9 8,-2 C9,5 2,9 -4,7 C-8,5 -9,0 -8,-2 Z" fill="#FFFFFF" stroke="#D4AF37" stroke-width="0.8"/>
+                <circle r="3.5" fill="#E6C36A"/>
+            </g>
+            <!-- Kuntum Melati Putih 5 Kelopak -->
+            <g transform="translate(98,32)">
+                <circle cx="0" cy="-7" r="5" fill="#FFFFFF"/>
+                <circle cx="7" cy="-2" r="5" fill="#FFFFFF"/>
+                <circle cx="4" cy="6" r="5" fill="#FFFFFF"/>
+                <circle cx="-4" cy="6" r="5" fill="#FFFFFF"/>
+                <circle cx="-7" cy="-2" r="5" fill="#FFFFFF"/>
+                <circle r="2.8" fill="#E6C36A"/>
+            </g>
+            <g transform="translate(34,104)">
+                <circle cx="0" cy="-6" r="4.5" fill="#FFFFFF"/>
+                <circle cx="6" cy="-2" r="4.5" fill="#FFFFFF"/>
+                <circle cx="4" cy="5" r="4.5" fill="#FFFFFF"/>
+                <circle cx="-4" cy="5" r="4.5" fill="#FFFFFF"/>
+                <circle cx="-6" cy="-2" r="4.5" fill="#FFFFFF"/>
+                <circle r="2.5" fill="#E6C36A"/>
+            </g>
+        </svg>
+
+        <!-- Pojok Kanan Atas -->
+        <svg class="w-32 h-32 sm:w-44 sm:h-44 fixed -top-2 -right-2 opacity-90 drop-shadow-lg scale-x-[-1]" viewBox="0 0 200 200">
+            <path d="M10,160 Q45,95 155,15" fill="none" stroke="#E6C36A" stroke-width="2" opacity="0.75"/>
+            <ellipse cx="48" cy="118" rx="18" ry="8" transform="rotate(-38 48 118)" fill="#5D7349"/>
+            <ellipse cx="105" cy="54" rx="19" ry="8" transform="rotate(-24 105 54)" fill="#6C8456"/>
+            <ellipse cx="78" cy="88" rx="15" ry="7" transform="rotate(28 78 88)" fill="#4D613C"/>
+            <circle cx="24" cy="145" r="4.5" fill="#FFFFFF"/>
+            <circle cx="24" cy="158" r="4" fill="#FBF6EE"/>
+            <circle cx="24" cy="170" r="3.5" fill="#FFFFFF"/>
+            <circle cx="142" cy="24" r="4.5" fill="#FFFFFF"/>
+            <circle cx="156" cy="24" r="4" fill="#FBF6EE"/>
+            <g transform="translate(52,52)">
+                <circle r="26" fill="#F5EFE6"/>
+                <circle r="20" fill="#FFFFFF"/>
+                <path d="M-14,-4 C-10,-16 10,-16 14,-4 C16,8 4,16 -6,12 C-14,9 -16,0 -14,-4 Z" fill="#F8F3EA" stroke="#E6C36A" stroke-width="0.8"/>
+                <path d="M-8,-2 C-5,-9 6,-9 8,-2 C9,5 2,9 -4,7 C-8,5 -9,0 -8,-2 Z" fill="#FFFFFF" stroke="#D4AF37" stroke-width="0.8"/>
+                <circle r="3.5" fill="#E6C36A"/>
+            </g>
+            <g transform="translate(98,32)">
+                <circle cx="0" cy="-7" r="5" fill="#FFFFFF"/>
+                <circle cx="7" cy="-2" r="5" fill="#FFFFFF"/>
+                <circle cx="4" cy="6" r="5" fill="#FFFFFF"/>
+                <circle cx="-4" cy="6" r="5" fill="#FFFFFF"/>
+                <circle cx="-7" cy="-2" r="5" fill="#FFFFFF"/>
+                <circle r="2.8" fill="#E6C36A"/>
+            </g>
+        </svg>
+
+        <!-- Pojok Kiri Bawah -->
+        <svg class="w-28 h-28 sm:w-40 sm:h-40 fixed -bottom-2 -left-2 opacity-90 drop-shadow-lg scale-y-[-1]" viewBox="0 0 200 200">
+            <path d="M10,160 Q45,95 155,15" fill="none" stroke="#E6C36A" stroke-width="2" opacity="0.75"/>
+            <ellipse cx="48" cy="118" rx="18" ry="8" transform="rotate(-38 48 118)" fill="#5D7349"/>
+            <ellipse cx="105" cy="54" rx="19" ry="8" transform="rotate(-24 105 54)" fill="#6C8456"/>
+            <g transform="translate(50,50)">
+                <circle r="24" fill="#F5EFE6"/>
+                <circle r="18" fill="#FFFFFF"/>
+                <path d="M-12,-4 C-8,-14 8,-14 12,-4 C14,7 3,14 -5,10 C-12,8 -14,0 -12,-4 Z" fill="#F8F3EA" stroke="#E6C36A" stroke-width="0.8"/>
+                <circle r="3" fill="#E6C36A"/>
+            </g>
+            <g transform="translate(92,34)">
+                <circle cx="0" cy="-6" r="4.5" fill="#FFFFFF"/>
+                <circle cx="6" cy="-2" r="4.5" fill="#FFFFFF"/>
+                <circle cx="4" cy="5" r="4.5" fill="#FFFFFF"/>
+                <circle cx="-4" cy="5" r="4.5" fill="#FFFFFF"/>
+                <circle cx="-6" cy="-2" r="4.5" fill="#FFFFFF"/>
+                <circle r="2.5" fill="#E6C36A"/>
+            </g>
+        </svg>
+
+        <!-- Pojok Kanan Bawah -->
+        <svg class="w-28 h-28 sm:w-40 sm:h-40 fixed -bottom-2 -right-2 opacity-90 drop-shadow-lg scale-[-1]" viewBox="0 0 200 200">
+            <path d="M10,160 Q45,95 155,15" fill="none" stroke="#E6C36A" stroke-width="2" opacity="0.75"/>
+            <ellipse cx="48" cy="118" rx="18" ry="8" transform="rotate(-38 48 118)" fill="#5D7349"/>
+            <ellipse cx="105" cy="54" rx="19" ry="8" transform="rotate(-24 105 54)" fill="#6C8456"/>
+            <g transform="translate(50,50)">
+                <circle r="24" fill="#F5EFE6"/>
+                <circle r="18" fill="#FFFFFF"/>
+                <path d="M-12,-4 C-8,-14 8,-14 12,-4 C14,7 3,14 -5,10 C-12,8 -14,0 -12,-4 Z" fill="#F8F3EA" stroke="#E6C36A" stroke-width="0.8"/>
+                <circle r="3" fill="#E6C36A"/>
+            </g>
+            <g transform="translate(92,34)">
+                <circle cx="0" cy="-6" r="4.5" fill="#FFFFFF"/>
+                <circle cx="6" cy="-2" r="4.5" fill="#FFFFFF"/>
+                <circle cx="4" cy="5" r="4.5" fill="#FFFFFF"/>
+                <circle cx="-4" cy="5" r="4.5" fill="#FFFFFF"/>
+                <circle cx="-6" cy="-2" r="4.5" fill="#FFFFFF"/>
+                <circle r="2.5" fill="#E6C36A"/>
+            </g>
+        </svg>
+    </div>
+
+    <!-- Bilah Atas: Penunjuk Slide & Pemutar Musik Lokal (lagu.mp3) -->
+    <header class="fixed top-3 left-3 right-3 z-30 flex items-center justify-between gap-2 pointer-events-none">
+        <div class="pointer-events-auto px-3.5 py-1.5 rounded-full maroon-glass text-xs font-semibold tracking-wider text-[#E6C79C] flex items-center gap-2">
+            <span class="w-2 h-2 rounded-full bg-[#E6C79C] animate-pulse"></span>
+            <span id="slide-indicator">1 / 8</span>
+        </div>
+
+        <div class="pointer-events-auto flex items-center gap-1.5 px-3 py-1.5 rounded-full maroon-glass">
+            <button id="music-toggle-btn" type="button" onclick="toggleBackgroundMusic()"
+                class="flex items-center gap-2 text-xs font-semibold text-[#FDF9F3] hover:text-[#E6C79C] transition px-1">
+                <div id="music-eq" class="flex items-end gap-0.5 h-3.5">
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                    <span class="eq-bar"></span>
+                </div>
+                <span id="music-label">Putar Lagu</span>
+            </button>
+            <label for="custom-audio-input" title="Pilih lagu dari perangkat"
+                class="cursor-pointer px-2 py-0.5 rounded-full bg-[#E6C79C]/20 hover:bg-[#E6C79C]/35 text-[11px] font-semibold text-[#E6C79C] transition">
+                ♪
+            </label>
+            <input id="custom-audio-input" type="file" accept="audio/*" class="hidden" onchange="loadCustomAudioFile(this)" />
+        </div>
+    </header>
+
+    <!-- Audio Player (memanggil lagu.mp3 di folder yang sama) -->
+    <audio id="bg-audio-player" src="lagu.mp3" autoplay loop playsinline preload="auto"></audio>
+
+    <!-- Toast Notifikasi -->
+    <div id="toast-box"
+        class="fixed top-16 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-full bg-[#E6C79C] text-[#3D281D] text-xs font-bold shadow-xl opacity-0 pointer-events-none transition-all duration-300">
+        Tersalin!
+    </div>
+
+    <!-- Kontainer Utama 8 Slide -->
+    <main id="slides-wrapper" class="relative w-full h-full">
+
+        <!-- SLIDE 1: SAMPUL PEMBUKA -->
+        <section class="slide-panel slide-bg-0 active" data-index="0">
+            <div class="maroon-glass rounded-3xl max-w-lg w-full p-6 sm:p-8 text-center relative">
+                <p class="text-[11px] sm:text-xs uppercase tracking-[0.25em] text-[#E6C79C] font-semibold">
+                    Walimatul Ursy • Adat Sunda
+                </p>
+
+                <!-- Bingkai Foto Sampul (sampul.jpg) -->
+                <div class="relative w-32 h-32 sm:w-36 sm:h-36 mx-auto mt-4 rounded-full p-1.5 bg-gradient-to-b from-[#E6C79C] via-[#D4AE7A] to-[#8C634C] shadow-2xl">
+                    <div class="w-full h-full rounded-full overflow-hidden bg-[#4F3527] flex items-center justify-center relative">
+                        <img id="cover-photo-img" src="sampul.jpg" alt="Foto Sampul Meilan & Zaki"
+                            class="w-full h-full object-cover object-top"
+                            onload="handleLocalPortraitLoaded(this, 'cover-photo-fallback')"
+                            onerror="handleLocalPortraitError(this, 'cover-photo-fallback')" />
+                        <div id="cover-photo-fallback" class="hidden text-center p-2">
+                            <span class="font-serif-sunda italic text-2xl text-[#E6C79C]">M &amp; Z</span>
+                            <p class="text-[10px] text-[#FDF9F3]/75 mt-0.5">sampul.jpg</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ilustrasi Animasi 2 Karakter Pengantin Sunda Bergandengan di Gapura Candi Bentar -->
+                <svg class="w-56 sm:w-64 h-auto mx-auto mt-3 couple-anim" viewBox="0 0 320 135" aria-label="Ilustrasi pengantin adat Sunda bergandengan">
+                    <!-- Gapura Candi Bentar -->
+                    <path d="M22,130 L22,52 Q85,12 160,12 Q235,12 298,52 L298,130" fill="none" stroke="#E6C79C" stroke-width="2.2" opacity="0.7"/>
+                    <path d="M36,130 L36,60 Q90,26 160,26 Q230,26 284,60 L284,130" fill="none" stroke="#E6C79C" stroke-width="1" stroke-dasharray="4 4" opacity="0.5"/>
+                    <!-- Mempelai Pria (Beskap Coklat Kopi & Bendo Sunda) -->
+                    <circle cx="122" cy="48" r="13" fill="#F3C9A8"/>
+                    <path d="M106,44 Q122,32 138,44 Z" fill="#3D281D" stroke="#E6C79C" stroke-width="1.5"/>
+                    <path d="M102,126 L106,66 Q122,60 138,66 L142,126 Z" fill="#6E4B38" stroke="#E6C79C" stroke-width="1.5"/>
+                    <!-- Mempelai Wanita (Siger Sunda Emas & Kebaya Krem Susu) -->
+                    <circle cx="198" cy="50" r="12.5" fill="#F6D1B6"/>
+                    <path d="M179,42 L198,22 L217,42 L208,45 L198,35 L188,45 Z" fill="#E6C79C"/>
+                    <path d="M178,126 L184,68 Q198,62 212,68 L222,126 Z" fill="#FDF9F3" stroke="#E6C79C" stroke-width="1.5"/>
+                    <!-- Tangan Bergandengan -->
+                    <path d="M138,88 Q160,96 182,88" fill="none" stroke="#E6C79C" stroke-width="3.2" stroke-linecap="round"/>
+                    <circle cx="160" cy="92" r="3" fill="#E6C79C"/>
+                </svg>
+
+                <h1 class="font-serif-sunda text-4xl sm:text-5xl font-bold text-[#FFF9F2] tracking-wide mt-1">
+                    Meilan &amp; Zaki
+                </h1>
+                <p class="text-xs sm:text-sm text-[#E6C79C] mt-1 font-medium">Sabtu, 2 Januari 2027</p>
+
+                <div class="mt-4 pt-3.5 border-t border-[#E6C79C]/30">
+                    <p class="text-xs text-[#FDF9F3]/85">Kepada Yth. Bapak/Ibu/Saudara/i:</p>
+                    <p id="guest-name-display" class="text-base sm:text-lg font-bold text-[#E6C79C] mt-0.5">
+                        Tamu Undangan
+                    </p>
+                </div>
+
+                <button type="button" onclick="openInvitation()"
+                    class="mt-5 inline-flex items-center justify-center gap-2 px-7 py-3 rounded-full bg-gradient-to-r from-[#E6C79C] via-[#D4AE7A] to-[#E6C79C] text-[#3D281D] font-bold text-sm shadow-lg hover:brightness-105 active:scale-95 transition">
+                    <span>Buka Undangan</span>
+                    <span aria-hidden="true">→</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- SLIDE 2: KATA SAMBUTAN & QS. AR-RUM AYAT 21 -->
+        <section class="slide-panel slide-bg-1" data-index="1">
+            <div class="maroon-glass rounded-3xl max-w-xl w-full p-6 sm:p-8 text-center">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-[#E6C79C] font-semibold">
+                    Kata Sambutan &amp; Firman Allah SWT
+                </p>
+
+                <!-- Ilustrasi Pasangan Berjalan Bergandengan di Taman Parahyangan -->
+                <svg class="w-48 h-auto mx-auto my-3 couple-anim" viewBox="0 0 280 110" aria-hidden="true">
+                    <path d="M20,96 Q140,84 260,96" fill="none" stroke="#E6C79C" stroke-width="1.5" opacity="0.55"/>
+                    <circle cx="112" cy="36" r="11" fill="#F3C9A8"/>
+                    <path d="M98,33 Q112,23 126,33 Z" fill="#3D281D" stroke="#E6C79C" stroke-width="1.3"/>
+                    <path d="M96,94 L100,50 Q112,45 124,50 L128,94 Z" fill="#6E4B38" stroke="#E6C79C" stroke-width="1.3"/>
+                    <circle cx="168" cy="38" r="10.5" fill="#F6D1B6"/>
+                    <path d="M153,31 L168,16 L183,31 Z" fill="#E6C79C"/>
+                    <path d="M152,94 L157,52 Q168,47 179,52 L185,94 Z" fill="#FDF9F3" stroke="#E6C79C" stroke-width="1.3"/>
+                    <path d="M124,68 Q140,74 156,68" fill="none" stroke="#E6C79C" stroke-width="2.8" stroke-linecap="round"/>
+                </svg>
+
+                <h2 class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#FFF9F2]">
+                    Assalamu’alaikum Warahmatullahi Wabarakatuh
+                </h2>
+                <p class="text-xs sm:text-sm text-[#FDF9F3]/90 leading-relaxed mt-3">
+                    Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk menghadiri acara pernikahan putra-putri kami dalam balutan kehangatan tradisi adat Sunda.
+                </p>
+
+                <div class="mt-5 p-4 sm:p-5 rounded-2xl bg-[#3D281D]/65 border border-[#E6C79C]/35">
+                    <p class="font-arabic text-xl sm:text-2xl text-[#E6C79C] leading-loose" dir="rtl">
+                        وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً
+                    </p>
+                    <p class="text-xs sm:text-sm italic text-[#FDF9F3]/90 leading-relaxed mt-2">
+                        “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”
+                    </p>
+                    <p class="text-xs font-bold text-[#E6C79C] mt-2">— QS. Ar-Rum Ayat 21 —</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 3: PROFIL MEMPELAI WANITA (meilan.jpg) -->
+        <section class="slide-panel slide-bg-2" data-index="2">
+            <div class="maroon-glass rounded-3xl max-w-md w-full p-6 sm:p-8 text-center">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-[#E6C79C] font-semibold">
+                    Mempelai Wanita
+                </p>
+
+                <div class="arch-frame w-44 h-56 sm:w-48 sm:h-60 mx-auto my-4 relative flex items-center justify-center">
+                    <img id="bride-photo-img" src="meilan.jpg" alt="Meilan Tri Wulandari, S.I.Kom"
+                        class="w-full h-full object-cover object-top"
+                        onload="handleLocalPortraitLoaded(this, 'bride-photo-fallback')"
+                        onerror="handleLocalPortraitError(this, 'bride-photo-fallback')" />
+                    <div id="bride-photo-fallback" class="hidden flex flex-col items-center justify-center p-4 text-center">
+                        <svg class="w-24 h-28 couple-anim" viewBox="0 0 120 140" aria-hidden="true">
+                            <circle cx="60" cy="46" r="18" fill="#F6D1B6"/>
+                            <path d="M32,36 L60,10 L88,36 L76,40 L60,24 L44,40 Z" fill="#E6C79C"/>
+                            <path d="M30,134 L40,72 Q60,64 80,72 L92,134 Z" fill="#FDF9F3" stroke="#E6C79C" stroke-width="2"/>
+                        </svg>
+                        <span class="text-[11px] text-[#E6C79C] mt-1">meilan.jpg</span>
+                    </div>
+                </div>
+
+                <h2 class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#FFF9F2]">
+                    Meilan Tri Wulandari, S.I.Kom
+                </h2>
+                <p class="text-sm font-semibold text-[#E6C79C] mt-1">Meilan</p>
+                <div class="w-16 h-px bg-[#E6C79C]/45 mx-auto my-3"></div>
+                <p class="text-xs sm:text-sm text-[#FDF9F3]/90 leading-relaxed">
+                    Putri dari<br />
+                    <strong class="text-[#FFF9F2]">Bapak Udin Syamsudin &amp; Ibu Saniyah</strong>
+                </p>
+            </div>
+        </section>
+
+        <!-- SLIDE 4: PROFIL MEMPELAI PRIA (zaki.jpg) -->
+        <section class="slide-panel slide-bg-3" data-index="3">
+            <div class="maroon-glass rounded-3xl max-w-md w-full p-6 sm:p-8 text-center">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-[#E6C79C] font-semibold">
+                    Mempelai Pria
+                </p>
+
+                <div class="arch-frame w-44 h-56 sm:w-48 sm:h-60 mx-auto my-4 relative flex items-center justify-center">
+                    <img id="groom-photo-img" src="zaki.jpg" alt="Nur Muhammad Zaki"
+                        class="w-full h-full object-cover object-top"
+                        onload="handleLocalPortraitLoaded(this, 'groom-photo-fallback')"
+                        onerror="handleLocalPortraitError(this, 'groom-photo-fallback')" />
+                    <div id="groom-photo-fallback" class="hidden flex flex-col items-center justify-center p-4 text-center">
+                        <svg class="w-24 h-28 couple-anim" viewBox="0 0 120 140" aria-hidden="true">
+                            <circle cx="60" cy="46" r="18" fill="#F3C9A8"/>
+                            <path d="M36,40 Q60,22 84,40 Z" fill="#3D281D" stroke="#E6C79C" stroke-width="2"/>
+                            <path d="M30,134 L38,72 Q60,64 82,72 L90,134 Z" fill="#6E4B38" stroke="#E6C79C" stroke-width="2"/>
+                        </svg>
+                        <span class="text-[11px] text-[#E6C79C] mt-1">zaki.jpg</span>
+                    </div>
+                </div>
+
+                <h2 class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#FFF9F2]">
+                    Nur Muhammad Zaki
+                </h2>
+                <p class="text-sm font-semibold text-[#E6C79C] mt-1">Zaki</p>
+                <div class="w-16 h-px bg-[#E6C79C]/45 mx-auto my-3"></div>
+                <p class="text-xs sm:text-sm text-[#FDF9F3]/90 leading-relaxed">
+                    Putra dari<br />
+                    <strong class="text-[#FFF9F2]">Bapak H. Lukman Adam &amp; Ibu Zaenab</strong>
+                </p>
+            </div>
+        </section>
+
+        <!-- SLIDE 5: WAKTU, LOKASI & HITUNG MUNDUR -->
+        <section class="slide-panel slide-bg-4" data-index="4">
+            <div class="maroon-glass rounded-3xl max-w-xl w-full p-6 sm:p-8 text-center">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-[#E6C79C] font-semibold">
+                    Rangkaian Acara &amp; Hitung Mundur
+                </p>
+                <h2 class="font-serif-sunda text-2xl sm:text-4xl font-bold text-[#FFF9F2] mt-1">
+                    Sabtu, 2 Januari 2027
+                </h2>
+
+                <!-- Hitung Mundur Real-Time -->
+                <div class="grid grid-cols-4 gap-2 sm:gap-3 my-5">
+                    <div class="rounded-2xl bg-[#3D281D]/75 border border-[#E6C79C]/40 py-3 px-1">
+                        <div id="cd-days" class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#E6C79C]">00</div>
+                        <div class="text-[11px] text-[#FDF9F3]/80 uppercase tracking-wider">Hari</div>
+                    </div>
+                    <div class="rounded-2xl bg-[#3D281D]/75 border border-[#E6C79C]/40 py-3 px-1">
+                        <div id="cd-hours" class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#E6C79C]">00</div>
+                        <div class="text-[11px] text-[#FDF9F3]/80 uppercase tracking-wider">Jam</div>
+                    </div>
+                    <div class="rounded-2xl bg-[#3D281D]/75 border border-[#E6C79C]/40 py-3 px-1">
+                        <div id="cd-mins" class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#E6C79C]">00</div>
+                        <div class="text-[11px] text-[#FDF9F3]/80 uppercase tracking-wider">Menit</div>
+                    </div>
+                    <div class="rounded-2xl bg-[#3D281D]/75 border border-[#E6C79C]/40 py-3 px-1">
+                        <div id="cd-secs" class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#E6C79C]">00</div>
+                        <div class="text-[11px] text-[#FDF9F3]/80 uppercase tracking-wider">Detik</div>
+                    </div>
+                </div>
+
+                <!-- Jadwal Akad & Resepsi -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-left">
+                    <div class="rounded-2xl bg-[#3D281D]/65 border border-[#E6C79C]/35 p-4">
+                        <p class="text-xs uppercase tracking-wider text-[#E6C79C] font-bold">Akad Nikah</p>
+                        <p class="text-base font-bold text-[#FFF9F2] mt-1">10.00 – 12.00 WIB</p>
+                        <p class="text-xs text-[#FDF9F3]/80 mt-1">Sabtu, 2 Januari 2027</p>
+                    </div>
+                    <div class="rounded-2xl bg-[#3D281D]/65 border border-[#E6C79C]/35 p-4">
+                        <p class="text-xs uppercase tracking-wider text-[#E6C79C] font-bold">Resepsi Pernikahan</p>
+                        <p class="text-base font-bold text-[#FFF9F2] mt-1">12.00 – 15.00 WIB</p>
+                        <p class="text-xs text-[#FDF9F3]/80 mt-1">Sabtu, 2 Januari 2027</p>
+                    </div>
+                </div>
+
+                <div class="flex flex-wrap items-center justify-center gap-3 mt-5">
+                    <a href="https://maps.app.goo.gl/sPoFmayCPKpfnBNZ6" target="_blank" rel="noopener noreferrer"
+                        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-gradient-to-r from-[#E6C79C] to-[#D4AE7A] text-[#3D281D] font-bold text-xs sm:text-sm shadow-lg hover:brightness-105 transition">
+                        <span>Buka Lokasi Google Maps</span>
+                    </a>
+                    <button type="button" onclick="downloadCalendarICS()"
+                        class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-[#3D281D]/80 border border-[#E6C79C]/60 text-[#E6C79C] font-semibold text-xs sm:text-sm hover:bg-[#E6C79C]/15 transition">
+                        <span>Simpan ke Kalender</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 6: GALERI FOTO BAGIAN 1 (galeri1.jpg & galeri2.jpg) -->
+        <section class="slide-panel slide-bg-5" data-index="5">
+            <div class="maroon-glass rounded-3xl max-w-xl w-full p-6 sm:p-8 text-center">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-[#E6C79C] font-semibold">
+                    Galeri Momen Bahagia • Bagian 1
+                </p>
+                <h2 class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#FFF9F2] mt-1">
+                    Jejak Kasih Meilan &amp; Zaki
+                </h2>
+
+                <div class="grid grid-cols-2 gap-3 sm:gap-4 mt-5">
+                    <!-- Momen I -->
+                    <div class="rounded-2xl overflow-hidden border-2 border-[#E6C79C]/60 bg-[#3D281D]/80 aspect-[3/4] relative flex items-center justify-center shadow-lg">
+                        <img src="galeri1.jpg" alt="Momen Bahagia I"
+                            class="w-full h-full object-cover object-center"
+                            onload="handleLocalPortraitLoaded(this, 'gal-fb-1')"
+                            onerror="handleLocalPortraitError(this, 'gal-fb-1')" />
+                        <div id="gal-fb-1" class="hidden p-3 text-center">
+                            <p class="font-serif-sunda italic text-lg text-[#E6C79C]">Momen I</p>
+                            <p class="text-[11px] text-[#FDF9F3]/70 mt-1">galeri1.jpg</p>
+                        </div>
+                    </div>
+
+                    <!-- Momen II -->
+                    <div class="rounded-2xl overflow-hidden border-2 border-[#E6C79C]/60 bg-[#3D281D]/80 aspect-[3/4] relative flex items-center justify-center shadow-lg">
+                        <img src="galeri2.jpg" alt="Momen Bahagia II"
+                            class="w-full h-full object-cover object-center"
+                            onload="handleLocalPortraitLoaded(this, 'gal-fb-2')"
+                            onerror="handleLocalPortraitError(this, 'gal-fb-2')" />
+                        <div id="gal-fb-2" class="hidden p-3 text-center">
+                            <p class="font-serif-sunda italic text-lg text-[#E6C79C]">Momen II</p>
+                            <p class="text-[11px] text-[#FDF9F3]/70 mt-1">galeri2.jpg</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 7: GALERI FOTO BAGIAN 2 (galeri3.jpg & galeri4.jpg) & AMPLOP DIGITAL -->
+        <section class="slide-panel slide-bg-6" data-index="6">
+            <div class="maroon-glass rounded-3xl max-w-xl w-full p-5 sm:p-7 text-center">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-[#E6C79C] font-semibold">
+                    Galeri Bagian 2 &amp; Amplop Digital
+                </p>
+                <h2 class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#FFF9F2] mt-1">
+                    Kenangan &amp; Tanda Kasih
+                </h2>
+
+                <!-- 2 Foto Galeri -->
+                <div class="grid grid-cols-2 gap-3 mt-4">
+                    <div class="rounded-2xl overflow-hidden border-2 border-[#E6C79C]/60 bg-[#3D281D]/80 aspect-[4/3] relative flex items-center justify-center">
+                        <img src="galeri3.jpg" alt="Momen Bahagia III"
+                            class="w-full h-full object-cover object-center"
+                            onload="handleLocalPortraitLoaded(this, 'gal-fb-3')"
+                            onerror="handleLocalPortraitError(this, 'gal-fb-3')" />
+                        <div id="gal-fb-3" class="hidden p-2 text-center">
+                            <p class="font-serif-sunda italic text-base text-[#E6C79C]">Momen III</p>
+                            <p class="text-[10px] text-[#FDF9F3]/70">galeri3.jpg</p>
+                        </div>
+                    </div>
+
+                    <div class="rounded-2xl overflow-hidden border-2 border-[#E6C79C]/60 bg-[#3D281D]/80 aspect-[4/3] relative flex items-center justify-center">
+                        <img src="galeri4.jpg" alt="Momen Bahagia IV"
+                            class="w-full h-full object-cover object-center"
+                            onload="handleLocalPortraitLoaded(this, 'gal-fb-4')"
+                            onerror="handleLocalPortraitError(this, 'gal-fb-4')" />
+                        <div id="gal-fb-4" class="hidden p-2 text-center">
+                            <p class="font-serif-sunda italic text-base text-[#E6C79C]">Momen IV</p>
+                            <p class="text-[10px] text-[#FDF9F3]/70">galeri4.jpg</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Amplop Digital: BCA & DANA -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4 text-left">
+                    <div class="rounded-2xl bg-[#3D281D]/75 border border-[#E6C79C]/45 p-3.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-[#E6C79C]">Bank BCA</span>
+                            <button type="button" onclick="copyAccount('1663290588', 'Rekening BCA Meilan')"
+                                class="px-2.5 py-1 rounded-full bg-[#E6C79C] text-[#3D281D] text-[11px] font-bold hover:brightness-105 transition">
+                                Salin
+                            </button>
+                        </div>
+                        <p class="text-base font-bold text-[#FFF9F2] tracking-wide mt-1">1663290588</p>
+                        <p class="text-[11px] text-[#FDF9F3]/80 mt-0.5">a.n. Meilan Tri Wulandari, S.I.Kom</p>
+                    </div>
+
+                    <div class="rounded-2xl bg-[#3D281D]/75 border border-[#E6C79C]/45 p-3.5">
+                        <div class="flex items-center justify-between">
+                            <span class="text-xs font-bold uppercase tracking-wider text-[#E6C79C]">DANA</span>
+                            <button type="button" onclick="copyAccount('087817053556', 'Nomor DANA Zaki')"
+                                class="px-2.5 py-1 rounded-full bg-[#E6C79C] text-[#3D281D] text-[11px] font-bold hover:brightness-105 transition">
+                                Salin
+                            </button>
+                        </div>
+                        <p class="text-base font-bold text-[#FFF9F2] tracking-wide mt-1">087817053556</p>
+                        <p class="text-[11px] text-[#FDF9F3]/80 mt-0.5">a.n. Nur Muhammad Zaki</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SLIDE 8: BUKU TAMU RSVP & PENUTUP -->
+        <section class="slide-panel slide-bg-7" data-index="7">
+            <div class="maroon-glass rounded-3xl max-w-xl w-full p-5 sm:p-7 text-center">
+                <p class="text-[11px] uppercase tracking-[0.25em] text-[#E6C79C] font-semibold">
+                    Buku Tamu &amp; Doa Restu
+                </p>
+                <h2 class="font-serif-sunda text-2xl sm:text-3xl font-bold text-[#FFF9F2] mt-1">
+                    Ucapan &amp; Konfirmasi Kehadiran
+                </h2>
+
+                <form id="rsvp-form" onsubmit="submitRsvpEntry(event)" class="mt-3 space-y-2.5 text-left">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <input id="rsvp-name" type="text" required placeholder="Nama Anda"
+                            class="w-full px-3.5 py-2.5 rounded-xl bg-[#3D281D]/80 border border-[#E6C79C]/40 text-xs sm:text-sm text-[#FDF9F3] placeholder-[#FDF9F3]/50 focus:outline-none focus:border-[#E6C79C]" />
+                        <select id="rsvp-status"
+                            class="w-full px-3.5 py-2.5 rounded-xl bg-[#3D281D]/80 border border-[#E6C79C]/40 text-xs sm:text-sm text-[#FDF9F3] focus:outline-none focus:border-[#E6C79C]">
+                            <option value="Hadir">InsyaAllah Hadir</option>
+                            <option value="Ragu-ragu">Masih Menyesuaikan</option>
+                            <option value="Berhalangan">Berhalangan Hadir</option>
+                        </select>
+                    </div>
+                    <textarea id="rsvp-message" rows="2" required placeholder="Tuliskan doa restu untuk Meilan & Zaki..."
+                        class="w-full px-3.5 py-2.5 rounded-xl bg-[#3D281D]/80 border border-[#E6C79C]/40 text-xs sm:text-sm text-[#FDF9F3] placeholder-[#FDF9F3]/50 focus:outline-none focus:border-[#E6C79C]"></textarea>
+                    <button type="submit"
+                        class="w-full py-2.5 rounded-full bg-gradient-to-r from-[#E6C79C] to-[#D4AE7A] text-[#3D281D] font-bold text-xs sm:text-sm shadow-md hover:brightness-105 transition">
+                        Kirim Ucapan &amp; Doa
+                    </button>
+                </form>
+
+                <!-- Daftar Ucapan Tamu -->
+                <div id="rsvp-entries-list" class="mt-3 max-h-36 overflow-y-auto space-y-2 text-left pr-1"></div>
+
+                <div class="mt-4 pt-3 border-t border-[#E6C79C]/25">
+                    <p class="text-xs text-[#E6C79C] font-semibold">
+                        Hatur Nuhun • Wassalamu’alaikum Warahmatullahi Wabarakatuh
+                    </p>
+                    <p class="font-serif-sunda text-lg font-bold text-[#FFF9F2] mt-0.5">
+                        Meilan &amp; Zaki
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Bilah Navigasi Bawah -->
+    <nav class="fixed bottom-3 left-1/2 -translate-x-1/2 z-30 flex items-center gap-2.5 px-3.5 py-2 rounded-full maroon-glass" aria-label="Navigasi Slide">
+        <button type="button" onclick="prevSlide()" aria-label="Slide Sebelumnya"
+            class="w-8 h-8 rounded-full bg-[#3D281D]/80 border border-[#E6C79C]/50 text-[#E6C79C] flex items-center justify-center text-sm font-bold hover:bg-[#E6C79C] hover:text-[#3D281D] transition">
+            ‹
+        </button>
+        <div id="slide-dots" class="flex items-center gap-1.5"></div>
+        <button type="button" onclick="nextSlide()" aria-label="Slide Selanjutnya"
+            class="w-8 h-8 rounded-full bg-[#3D281D]/80 border border-[#E6C79C]/50 text-[#E6C79C] flex items-center justify-center text-sm font-bold hover:bg-[#E6C79C] hover:text-[#3D281D] transition">
+            ›
+        </button>
+    </nav>
+
+    <script>
+        // State & elemen utama
+        const slidePanels = Array.from(document.querySelectorAll('.slide-panel'));
+        const slideDotsContainer = document.getElementById('slide-dots');
+        const slideIndicator = document.getElementById('slide-indicator');
+        const bgAudioPlayer = document.getElementById('bg-audio-player');
+        const musicLabel = document.getElementById('music-label');
+        const musicEq = document.getElementById('music-eq');
+        let currentSlideIndex = 0;
+
+        // Buat titik navigasi untuk 8 slide
+        slidePanels.forEach((_, idx) => {
+            const dotBtn = document.createElement('button');
+            dotBtn.type = 'button';
+            dotBtn.ariaLabel = `Ke slide ${idx + 1}`;
+            dotBtn.className = 'h-2 rounded-full transition-all duration-300 ' + (idx === 0 ? 'w-5 bg-[#E6C79C]' : 'w-2 bg-[#FDF9F3]/35');
+            dotBtn.onclick = () => goToSlide(idx);
+            slideDotsContainer.appendChild(dotBtn);
+        });
+
+        function updateSlideUI(index) {
+            currentSlideIndex = (index + slidePanels.length) % slidePanels.length;
+            slidePanels.forEach((panel, idx) => {
+                panel.classList.toggle('active', idx === currentSlideIndex);
+                if (idx === currentSlideIndex) panel.scrollTop = 0;
+            });
+
+            Array.from(slideDotsContainer.children).forEach((dot, idx) => {
+                if (idx === currentSlideIndex) {
+                    dot.className = 'h-2 w-5 rounded-full bg-[#E6C79C] transition-all duration-300';
+                } else {
+                    dot.className = 'h-2 w-2 rounded-full bg-[#FDF9F3]/35 transition-all duration-300';
+                }
+            });
+
+            if (slideIndicator) {
+                slideIndicator.textContent = `${currentSlideIndex + 1} / ${slidePanels.length}`;
+            }
+        }
+
+        function goToSlide(index) {
+            updateSlideUI(index);
+        }
+
+        function nextSlide() {
+            updateSlideUI(currentSlideIndex + 1);
+        }
+
+        function prevSlide() {
+            updateSlideUI(currentSlideIndex - 1);
+        }
+
+        // Buka undangan dari Slide 1 & mulai musik
+        function openInvitation() {
+            goToSlide(1);
+            if (bgAudioPlayer && bgAudioPlayer.paused) {
+                bgAudioPlayer.play().catch(() => {});
+            }
+        }
+
+        // Navigasi gestur usap (swipe) & keyboard
+        let touchStartX = 0;
+        let touchStartY = 0;
+        document.addEventListener('touchstart', (e) => {
+            touchStartX = e.changedTouches[0].clientX;
+            touchStartY = e.changedTouches[0].clientY;
+        }, { passive: true });
+
+        document.addEventListener('touchend', (e) => {
+            const deltaX = e.changedTouches[0].clientX - touchStartX;
+            const deltaY = e.changedTouches[0].clientY - touchStartY;
+            if (Math.abs(deltaX) > 45 && Math.abs(deltaX) > Math.abs(deltaY)) {
+                if (deltaX < 0) nextSlide();
+                else prevSlide();
+            }
+        }, { passive: true });
+
+        document.addEventListener('keydown', (e) => {
+            if (['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) return;
+            if (e.key === 'ArrowRight') nextSlide();
+            else if (e.key === 'ArrowLeft') prevSlide();
+        });
+
+        // Inisialisasi nama tamu dari parameter URL (?to=Nama+Tamu)
+        function initGuestName() {
+            const params = new URLSearchParams(window.location.search);
+            const guestParam = params.get('to') || params.get('tamu') || params.get('guest');
+            const guestDisplay = document.getElementById('guest-name-display');
+            if (guestDisplay && guestParam && guestParam.trim()) {
+                guestDisplay.textContent = guestParam.trim();
+            }
+        }
+
+        // Penghitung mundur menuju Sabtu, 2 Januari 2027 pukul 10.00 WIB (03.00 UTC)
+        const WEDDING_TARGET_UTC = Date.UTC(2027, 0, 2, 3, 0, 0);
+        function updateCountdown() {
+            const now = Date.now();
+            const diff = Math.max(0, WEDDING_TARGET_UTC - now);
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff / (1000 * 60 * 60)) % 24);
+            const mins = Math.floor((diff / (1000 * 60)) % 60);
+            const secs = Math.floor((diff / 1000) % 60);
+
+            const daysEl = document.getElementById('cd-days');
+            const hoursEl = document.getElementById('cd-hours');
+            const minsEl = document.getElementById('cd-mins');
+            const secsEl = document.getElementById('cd-secs');
+
+            if (daysEl) daysEl.textContent = String(days).padStart(2, '0');
+            if (hoursEl) hoursEl.textContent = String(hours).padStart(2, '0');
+            if (minsEl) minsEl.textContent = String(mins).padStart(2, '0');
+            if (secsEl) secsEl.textContent = String(secs).padStart(2, '0');
+        }
+
+        // Kontrol musik latar & Autoplay pintar (langsung jalan + fallback sentuhan pertama)
+        let musicAutoStarted = false;
+
+        function setMusicVisualState(isPlaying) {
+            if (musicLabel) musicLabel.textContent = isPlaying ? 'Jeda Lagu' : 'Putar Lagu';
+            if (musicEq) musicEq.classList.toggle('eq-playing', isPlaying);
+        }
+
+        function tryAutoPlayMusic() {
+            if (!bgAudioPlayer || musicAutoStarted) return;
+            bgAudioPlayer.volume = 0.85;
+            const playPromise = bgAudioPlayer.play();
+            if (playPromise !== undefined) {
+                playPromise
+                    .then(() => {
+                        musicAutoStarted = true;
+                        removeAutoPlayUnlockListeners();
+                    })
+                    .catch(() => {
+                        // Browser memblokir autoplay sebelum ada interaksi; akan otomatis jalan pada sentuhan pertama
+                    });
+            }
+        }
+
+        function unlockMusicOnFirstInteraction() {
+            if (!bgAudioPlayer) return;
+            bgAudioPlayer.play()
+                .then(() => {
+                    musicAutoStarted = true;
+                    removeAutoPlayUnlockListeners();
+                })
+                .catch(() => {});
+        }
+
+        function removeAutoPlayUnlockListeners() {
+            ['pointerdown', 'touchstart', 'click', 'keydown'].forEach((evt) => {
+                document.removeEventListener(evt, unlockMusicOnFirstInteraction);
+            });
+        }
+
+        function toggleBackgroundMusic() {
+            if (!bgAudioPlayer) return;
+            if (bgAudioPlayer.paused) {
+                bgAudioPlayer.play()
+                    .then(() => {
+                        musicAutoStarted = true;
+                        removeAutoPlayUnlockListeners();
+                        showToast('Memutar musik latar...');
+                    })
+                    .catch(() => showToast('File lagu.mp3 belum ditemukan, pilih MP3 dari ikon ♪.'));
+            } else {
+                musicAutoStarted = true;
+                removeAutoPlayUnlockListeners();
+                bgAudioPlayer.pause();
+            }
+        }
+
+        function loadCustomAudioFile(inputEl) {
+            const file = inputEl.files && inputEl.files[0];
+            if (!file || !bgAudioPlayer) return;
+            const objectUrl = URL.createObjectURL(file);
+            bgAudioPlayer.src = objectUrl;
+            bgAudioPlayer.play()
+                .then(() => {
+                    musicAutoStarted = true;
+                    removeAutoPlayUnlockListeners();
+                    showToast(`Memutar: ${file.name}`);
+                })
+                .catch(() => {});
+        }
+
+        // Toast notifikasi ringan
+        let toastTimer = null;
+        function showToast(message) {
+            const toastBox = document.getElementById('toast-box');
+            if (!toastBox) return;
+            toastBox.textContent = message;
+            toastBox.classList.remove('opacity-0');
+            toastBox.classList.add('opacity-100');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                toastBox.classList.remove('opacity-100');
+                toastBox.classList.add('opacity-0');
+            }, 2400);
+        }
+
+        // Salin nomor rekening / e-wallet
+        function copyAccount(numberText, label) {
+            if (navigator.clipboard && navigator.clipboard.writeText) {
+                navigator.clipboard.writeText(numberText)
+                    .then(() => showToast(`${label} (${numberText}) berhasil disalin!`))
+                    .catch(() => fallbackCopyText(numberText, label));
+            } else {
+                fallbackCopyText(numberText, label);
+            }
+        }
+
+        function fallbackCopyText(text, label) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+            showToast(`${label} (${text}) berhasil disalin!`);
+        }
+
+        // Unduh pengingat kalender (.ics)
+        function downloadCalendarICS() {
+            const icsContent = [
+                'BEGIN:VCALENDAR',
+                'VERSION:2.0',
+                'PRODID:-//Undangan Pernikahan Meilan & Zaki//ID',
+                'BEGIN:VEVENT',
+                'SUMMARY:Pernikahan Meilan Tri Wulandari, S.I.Kom & Nur Muhammad Zaki',
+                'DESCRIPTION:Akad Nikah (10.00-12.00 WIB) & Resepsi (12.00-15.00 WIB)',
+                'DTSTART:20270102T030000Z',
+                'DTEND:20270102T080000Z',
+                'LOCATION:https://maps.app.goo.gl/sPoFmayCPKpfnBNZ6',
+                'END:VEVENT',
+                'END:VCALENDAR'
+            ].join('\r\n');
+
+            const blob = new Blob([icsContent], { type: 'text/calendar;charset=utf-8' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Pernikahan-Meilan-dan-Zaki.ics';
+            link.click();
+            URL.revokeObjectURL(url);
+            showToast('Jadwal acara diunduh ke kalender.');
+        }
+
+        // Buku Tamu RSVP (tersimpan di localStorage)
+        const RSVP_STORAGE_KEY = 'rsvp_meilan_zaki_sunda_v1';
+        function getRsvpEntries() {
+            try {
+                const raw = localStorage.getItem(RSVP_STORAGE_KEY);
+                return raw ? JSON.parse(raw) : [];
+            } catch {
+                return [];
+            }
+        }
+
+        function escapeHtml(str) {
+            return String(str)
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;');
+        }
+
+        function renderRsvpEntries() {
+            const container = document.getElementById('rsvp-entries-list');
+            if (!container) return;
+            const entries = getRsvpEntries();
+            if (entries.length === 0) {
+                container.innerHTML = `
+                    <div class="rounded-xl bg-[#3D281D]/60 border border-[#E6C79C]/25 p-3 text-xs text-[#FDF9F3]/75 text-center">
+                        Jadilah yang pertama mengirimkan doa restu untuk Meilan &amp; Zaki.
+                    </div>`;
+                return;
+            }
+
+            container.innerHTML = entries.map((item) => `
+                <div class="rounded-xl bg-[#3D281D]/70 border border-[#E6C79C]/30 p-3">
+                    <div class="flex items-center justify-between gap-2">
+                        <span class="text-xs font-bold text-[#FFF9F2]">${escapeHtml(item.name)}</span>
+                        <span class="px-2 py-0.5 rounded-full bg-[#E6C79C]/20 text-[#E6C79C] text-[10px] font-semibold">${escapeHtml(item.status)}</span>
+                    </div>
+                    <p class="text-xs text-[#FDF9F3]/85 mt-1 leading-relaxed">${escapeHtml(item.message)}</p>
+                </div>
+            `).join('');
+        }
+
+        function submitRsvpEntry(event) {
+            event.preventDefault();
+            const nameInput = document.getElementById('rsvp-name');
+            const statusSelect = document.getElementById('rsvp-status');
+            const messageInput = document.getElementById('rsvp-message');
+            if (!nameInput || !statusSelect || !messageInput) return;
+
+            const entries = getRsvpEntries();
+            entries.unshift({
+                name: nameInput.value.trim(),
+                status: statusSelect.value,
+                message: messageInput.value.trim()
+            });
+
+            try {
+                localStorage.setItem(RSVP_STORAGE_KEY, JSON.stringify(entries));
+            } catch {}
+
+            event.target.reset();
+            renderRsvpEntries();
+            showToast('Terima kasih atas doa restu Anda!');
+        }
+
+        // Inisialisasi aplikasi saat halaman siap
+        document.addEventListener('DOMContentLoaded', () => {
+            initGuestName();
+            updateCountdown();
+            setInterval(updateCountdown, 1000);
+            renderRsvpEntries();
+            updateSlideUI(0);
+
+            if (bgAudioPlayer) {
+                bgAudioPlayer.addEventListener('play', () => setMusicVisualState(true));
+                bgAudioPlayer.addEventListener('pause', () => setMusicVisualState(false));
+                bgAudioPlayer.addEventListener('ended', () => setMusicVisualState(false));
+
+                // Coba autoplay segera saat halaman dimuat
+                tryAutoPlayMusic();
+
+                // Jika diblokir kebijakan browser HP/Chrome/WA, otomatis putar pada ketukan/usapan pertama di mana saja
+                ['pointerdown', 'touchstart', 'click', 'keydown'].forEach((evt) => {
+                    document.addEventListener(evt, unlockMusicOnFirstInteraction, { once: true, passive: true });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
